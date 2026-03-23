@@ -1,0 +1,5 @@
+package com.chandan.studentApp.controller;
+
+public class StudentRestController {
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.chandan.entity&apos; to &apos;com.chandan.studentApp.entity&apos;&#x0D;&#x0A;- Original project: &apos;studentApp&apos;&#x0D;&#x0A;- Original element: &apos;studentApp/src/main/java/com.chandan.entity&apos;&#x0D;&#x0A;- Renamed element: &apos;studentApp/src/main/java/com.chandan.studentApp.entity&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.chandan.entity&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.chandan.entity" name="com.chandan.studentApp.entity" qualified="false" references="true" stamp="1774272659357" textual="false" version="1.0"/>
+</session>

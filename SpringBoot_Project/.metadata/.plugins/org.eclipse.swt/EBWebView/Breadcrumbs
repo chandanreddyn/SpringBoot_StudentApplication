@@ -1,0 +1,58 @@
+2:57:30 Microsoft.Shutdown.TabStripModel.CloseTabs
+2:57:30 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+2:57:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+2:57:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+2:57:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+2:57:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+2:57:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+2:57:30 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+2:57:30 Tab2 RenderProcessGone
+2:57:30 Microsoft.UnloadController.ClearUnloadState
+2:57:30 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+2:57:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+2:57:30 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+2:57:30 Microsoft.UnloadController.ClearUnloadState
+2:57:30 Browser2 Close Tab2 at 0
+2:57:30 Tab2 WebContentsDestroyed
+2:57:30 Microsoft.UnloadController.TabStripEmpty
+2:57:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+2:57:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:57:30 Microsoft.Shutdown.OnWindowClosing
+2:57:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+2:57:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:57:30 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+2:57:30 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+2:57:30 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+2:57:30 Widget Closed: BrowserWidget
+2:57:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:57:30 Microsoft.Shutdown.OnWindowClosing
+2:57:30 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+2:57:30 Microsoft.Browser_Removed
+2:57:53 Microsoft.NewBrowser_Popup
+2:57:53 Microsoft.BrowserList.AddBrowser
+2:57:53 Browser6 Insert active Tab6 at 0
+2:57:53 Tab6 StartNav34 #auto_toplevel
+2:57:53 Tab6 StartNav35 #typed
+2:57:53 Tab6 FinishNav34
+2:57:53 Tab6 PageLoad
+2:57:53 Tab6 FinishNav35
+2:57:53 Tab6 PageLoad
+2:57:54 Microsoft.NewBrowser_Popup
+2:57:54 Microsoft.BrowserList.AddBrowser
+2:57:54 Browser7 Insert active Tab7 at 0
+2:57:54 Tab7 StartNav36 #auto_toplevel
+2:57:54 Tab7 FinishNav36
+2:57:54 Tab7 PageLoad
+2:57:54 Tab7 StartNav37 #typed
+2:57:54 Tab7 FinishNav37
+2:57:54 Tab7 PageLoad
+2:57:54 Tab6 StartNav38 #typed
+2:57:54 Tab6 FinishNav38
+2:57:54 Tab6 PageLoad
+2:57:54 Tab7 StartNav39 #typed
+2:57:54 Tab7 FinishNav39
+2:57:54 Tab7 PageLoad
+3:03:48 Tab6 StartNav40 #typed
+3:03:48 Tab6 FinishNav40
+3:03:48 Tab6 PageLoad
+3:22:10 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

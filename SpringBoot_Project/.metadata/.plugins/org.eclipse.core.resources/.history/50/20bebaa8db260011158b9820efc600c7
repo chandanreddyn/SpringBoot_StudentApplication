@@ -1,0 +1,5 @@
+package com.chandan.studentApp.exception;
+
+public class GlobalExceptionHandler {
+
+}
